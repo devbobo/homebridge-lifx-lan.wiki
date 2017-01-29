@@ -1,4 +1,4 @@
-1. Download and install Hesperus from the App Store
+1. Download and install [Hesperus](https://itunes.apple.com/us/app/hesperus/id969348892) from the App Store
 2. Launch Hesperus
 3. Click the Settings icon
 
